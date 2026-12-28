@@ -9,7 +9,7 @@ import { useOnClickOutside } from '@hooks';
 const StyledMenu = styled.div`
   display: none;
 
-  @media (max-width: 768px) {
+  @media (max-width: 960px) {
     display: block;
   }
 `;
@@ -17,7 +17,7 @@ const StyledMenu = styled.div`
 const StyledHamburgerButton = styled.button`
   display: none;
 
-  @media (max-width: 768px) {
+  @media (max-width: 960px) {
     ${({ theme }) => theme.mixins.flexCenter};
     position: relative;
     z-index: 10;
@@ -74,7 +74,7 @@ const StyledHamburgerButton = styled.button`
       top: ${props => (props.menuOpen ? `0` : `-10px`)};
       opacity: ${props => (props.menuOpen ? 0 : 1)};
       transition: ${({ menuOpen }) =>
-    menuOpen ? 'var(--ham-before-active)' : 'var(--ham-before)'};
+        menuOpen ? 'var(--ham-before-active)' : 'var(--ham-before)'};
     }
     &:after {
       width: ${props => (props.menuOpen ? `100%` : `80%`)};
@@ -88,7 +88,7 @@ const StyledHamburgerButton = styled.button`
 const StyledSidebar = styled.aside`
   display: none;
 
-  @media (max-width: 768px) {
+  @media (max-width: 960px) {
     ${({ theme }) => theme.mixins.flexCenter};
     position: fixed;
     top: 0;
@@ -130,14 +130,6 @@ const StyledSidebar = styled.aside`
       @media (max-width: 600px) {
         margin: 0 auto 10px;
       }
-
-      &:before {
-        content: '0' counter(item) '.';
-        display: block;
-        margin-bottom: 5px;
-        color: var(--green);
-        font-size: var(--fz-sm);
-      }
     }
 
     a {
@@ -147,7 +139,7 @@ const StyledSidebar = styled.aside`
     }
   }
 
-  .resume-link {
+  .contact-link {
     ${({ theme }) => theme.mixins.bigButton};
     padding: 18px 50px;
     margin: 10% auto 0;
@@ -215,7 +207,7 @@ const Menu = () => {
   };
 
   const onResize = e => {
-    if (e.currentTarget.innerWidth > 768) {
+    if (e.currentTarget.innerWidth > 960) {
       setMenuOpen(false);
     }
   };
@@ -266,9 +258,9 @@ const Menu = () => {
               </ol>
             )}
 
-            <a href="/resume.pdf" className="resume-link">
-              Resume
-            </a>
+            <Link to="/#contact" className="contact-link" onClick={() => setMenuOpen(false)}>
+              Free office visit
+            </Link>
           </nav>
         </StyledSidebar>
       </div>

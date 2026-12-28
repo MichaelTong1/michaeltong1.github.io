@@ -1,0 +1,91 @@
+{
+ "slug": "law",
+ "nav": "Law firms",
+ "title": "Managed IT for Small Law Firms in Dallas-Fort Worth",
+ "meta": "Managed IT for solo and small law firms in Dallas-Fort Worth: email security, access control, tested backups and help with the software you use.",
+ "h1": "IT support for solo and small law firms",
+ "lede": "Your client files, your calendar and your court notices all run through a few computers and one email system. We keep those secured, backed up and working, so you know who can open what and can get a file back when you need it.",
+ "problems": [
+  {
+   "h": "Someone else is reading the firm's mailbox",
+   "p": "One stolen password can let a stranger read months of client correspondence and send mail as you, often around a settlement payment. It can go on quietly if nobody checks the sign-in and forwarding settings. We turn on multi-factor sign-in, filter phishing, review mailbox forwarding rules, and set up SPF, DKIM and DMARC so forged mail in your name is easier for others to reject."
+  },
+  {
+   "h": "Everyone can open every matter",
+   "p": "Many small firms run on one shared folder that every employee, and sometimes a former one, can open. That is hard to defend when a matter needs to be walled off or a paralegal leaves. We set folder permissions by person or group, and remove access as part of offboarding when you tell us someone is going."
+  },
+  {
+   "h": "The matter folder that got overwritten",
+   "p": "A folder dragged into the wrong place or a brief saved over the wrong version may not be noticed until the week it is due. A synced copy does not help much, because the mistake syncs too. We back up your file-share PC and Microsoft 365 to the cloud every day, and run periodic test restores to check that files come back."
+  },
+  {
+   "h": "The computer that fails on filing day",
+   "p": "An update waiting to restart, a full disk or a scanner that dropped off the network always costs more when a deadline is close. Most of these give some warning. We patch Windows and macOS on a schedule, watch disk space and hardware health, and work with the scanner or software vendor when the fault is on their side."
+  }
+ ],
+ "tools": [
+  {
+   "name": "Clio",
+   "note": "The Clio desktop app opens matter documents in Word or Acrobat on your computer. Installing it removes the older Clio Drive, so each PC should be moved over deliberately and checked."
+  },
+  {
+   "name": "Microsoft Word and Outlook",
+   "note": "Most drafting and client mail lives here. Check that any add-in you rely on works with the new Outlook before anyone switches from classic Outlook."
+  },
+  {
+   "name": "Adobe Acrobat",
+   "note": "Used to combine, redact and sanitize PDFs. Drawing a black box over text is not redaction, so staff need a version that includes the real redaction tool."
+  },
+  {
+   "name": "eFileTexas and your e-filing provider",
+   "note": "Texas courts require text-searchable PDFs without passwords or encryption. Filing notices arrive by email, so your spam filter has to let them through."
+  },
+  {
+   "name": "ScanSnap or similar document scanner",
+   "note": "ScanSnap Home runs on current Windows and macOS versions. The Texas e-filing standards call for 300 DPI scans, and the save folder should be one that is backed up."
+  },
+  {
+   "name": "QuickBooks",
+   "note": "Intuit no longer sells new Desktop Pro or Premier subscriptions, though existing subscribers can renew. If you keep a Desktop company file, it needs restricted access and its own place in the backup."
+  },
+  {
+   "name": "The file-share PC",
+   "note": "Often an ordinary desktop holding every closed matter. It needs patching, disk monitoring, restricted folders and a daily backup that leaves the building."
+  }
+ ],
+ "rule": {
+  "h": "Confidentiality and competence include your technology",
+  "p": "Rule 1.05 of the Texas Disciplinary Rules of Professional Conduct bars a lawyer from knowingly revealing a client's confidential information, with listed exceptions. Comment 8 to Rule 1.01 says staying competent includes knowing the benefits and risks of relevant technology. Texas Professional Ethics Committee Opinion 680 allows cloud storage of client information if the lawyer takes reasonable precautions, such as reviewing the provider's terms, understanding its security and training staff. These duties belong to the lawyer and cannot be handed to an IT provider. We help you meet them by managing access, encryption settings and backups, and by explaining in plain terms how your systems work.",
+  "source_name": "Texas Disciplinary Rules of Professional Conduct, Supreme Court of Texas",
+  "source_url": "https://www.txcourts.gov/media/1453540/texas-disciplinary-rules-of-professional-conduct.pdf"
+ },
+ "week": [
+  {
+   "h": "Week one: find out what you have",
+   "p": "Michael lists every computer, account, shared folder and vendor login, and who can reach each one. You get the list, including any former employees who still have access."
+  },
+  {
+   "h": "Weeks two and three: close the gaps",
+   "p": "We turn on multi-factor sign-in, set folder permissions by matter or role, install managed antivirus and start daily backups. Changes are scheduled around your hearings and filing deadlines."
+  },
+  {
+   "h": "Week four: prove it works",
+   "p": "We restore a sample folder from backup while you watch, test a scan and a PDF from each workstation, and agree on who to tell when someone joins or leaves."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Will you be able to see our client files?",
+   "a": "Administering your systems means we could technically reach them, so treat us like any other vendor with access to confidential information. We only open files when a support request needs it, and you can put confidentiality terms in our agreement."
+  },
+  {
+   "q": "Do you support Clio or our other practice software?",
+   "a": "We install it, keep it updated, sort out the computer and network side, and work with the vendor's support team for you. We do not configure billing rules or trust accounting, and we are not a practice software consultant."
+  },
+  {
+   "q": "Can you certify that the firm meets its ethics duties?",
+   "a": "No. We can put sensible controls in place and tell you exactly what is and is not covered. Whether that satisfies the rules is your judgment, or that of your ethics counsel."
+  }
+ ],
+ "figure_alt": "Illustration of a small law office desk with a document scanner, a monitor showing a redacted page, a firewall, a shelf of law books, and a file-share PC beside boxes of closed files."
+}

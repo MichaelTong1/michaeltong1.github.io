@@ -25,22 +25,46 @@ module.exports = {
     // },
   ],
 
+  phone: '(972) 571-5723',
+
   navLinks: [
+    { name: 'Services', url: '/services/' },
+    { name: 'Pricing', url: '/pricing/' },
+    { name: 'Industries', url: '/industries/' },
+    { name: 'About', url: '/about/' },
+  ],
+
+  // One page each, built from content/industries/<slug>.json and <slug>.svg
+  industries: [
     {
-      name: 'About',
-      url: '/#about',
+      slug: 'land-surveying',
+      name: 'Land surveying',
+      line: 'Job files, field-to-office sync and CAD workstations.',
     },
     {
-      name: 'Experience',
-      url: '/#jobs',
+      slug: 'title-insurance',
+      name: 'Title and insurance',
+      line: 'Wire fraud, shared logins and closing-day computers.',
     },
-    // {
-    //   name: 'Work',
-    //   url: '/#projects',
-    // },
     {
-      name: 'Contact',
-      url: '/#contact',
+      slug: 'accounting',
+      name: 'Accounting and tax',
+      line: 'Client data, tax software and your written security plan.',
+    },
+    {
+      slug: 'engineering-architecture',
+      name: 'Engineering and architecture',
+      line: 'Linked drawings, shared models and version changes.',
+    },
+    {
+      slug: 'construction',
+      name: 'Construction',
+      line: 'Office, job trailer and payment-change emails.',
+    },
+    {
+      slug: 'law',
+      name: 'Law firms',
+      line: 'Matter access, mailbox security and filing deadlines.',
     },
   ],
 

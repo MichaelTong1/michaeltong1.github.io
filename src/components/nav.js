@@ -33,7 +33,7 @@ const StyledHeader = styled.header`
 
   @media (prefers-reduced-motion: no-preference) {
     ${props =>
-    props.scrollDirection === 'up' &&
+      props.scrollDirection === 'up' &&
       !props.scrolledToTop &&
       css`
         height: var(--nav-scroll-height);
@@ -43,7 +43,7 @@ const StyledHeader = styled.header`
       `};
 
     ${props =>
-    props.scrollDirection === 'down' &&
+      props.scrollDirection === 'down' &&
       !props.scrolledToTop &&
       css`
         height: var(--nav-scroll-height);
@@ -66,9 +66,14 @@ const StyledNav = styled.nav`
     ${({ theme }) => theme.mixins.flexCenter};
 
     a {
+      display: flex;
+      align-items: center;
+      gap: 14px;
       color: var(--green);
-      width: 42px;
-      height: 42px;
+      font-family: var(--font-sans);
+      font-size: var(--fz-xl);
+      font-weight: 600;
+      white-space: nowrap;
 
       &:hover,
       &:focus {
@@ -78,6 +83,8 @@ const StyledNav = styled.nav`
       }
 
       svg {
+        width: 38px;
+        height: 38px;
         fill: none;
         transition: var(--transition);
         user-select: none;
@@ -90,7 +97,7 @@ const StyledLinks = styled.div`
   display: flex;
   align-items: center;
 
-  @media (max-width: 768px) {
+  @media (max-width: 960px) {
     display: none;
   }
 
@@ -108,19 +115,11 @@ const StyledLinks = styled.div`
 
       a {
         padding: 10px;
-
-        &:before {
-          content: '0' counter(item) '.';
-          margin-right: 5px;
-          color: var(--green);
-          font-size: var(--fz-xxs);
-          text-align: right;
-        }
       }
     }
   }
 
-  .resume-button {
+  .contact-button {
     ${({ theme }) => theme.mixins.smallButton};
     margin-left: 15px;
     font-size: var(--fz-xs);
@@ -161,21 +160,23 @@ const Nav = ({ isHome }) => {
   const Logo = (
     <div className="logo" tabIndex="-1">
       {isHome ? (
-        <a href="/" aria-label="home">
+        <a href="/" aria-label="Tong Digital Solutions home">
           <IconLogo />
+          <span>Tong Digital Solutions</span>
         </a>
       ) : (
-        <Link to="/" aria-label="home">
+        <Link to="/" aria-label="Tong Digital Solutions home">
           <IconLogo />
+          <span>Tong Digital Solutions</span>
         </Link>
       )}
     </div>
   );
 
-  const ResumeLink = (
-    <a className="resume-button" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-      Resume
-    </a>
+  const ContactLink = (
+    <Link className="contact-button" to="/#contact">
+      Free office visit
+    </Link>
   );
 
   return (
@@ -194,7 +195,7 @@ const Nav = ({ isHome }) => {
                     </li>
                   ))}
               </ol>
-              <div>{ResumeLink}</div>
+              <div>{ContactLink}</div>
             </StyledLinks>
 
             <Menu />
@@ -228,7 +229,7 @@ const Nav = ({ isHome }) => {
                 {isMounted && (
                   <CSSTransition classNames={fadeDownClass} timeout={timeout}>
                     <div style={{ transitionDelay: `${isHome ? navLinks.length * 100 : 0}ms` }}>
-                      {ResumeLink}
+                      {ContactLink}
                     </div>
                   </CSSTransition>
                 )}

@@ -1,0 +1,39 @@
+{
+ "slug":"accounting",
+ "nav":"Accounting",
+ "title":"IT for CPA and Bookkeeping Firms in Dallas-Fort Worth",
+ "meta":"Managed IT for small DFW CPA and bookkeeping firms: secure email, tax software PCs, tested backups and help with your written security plan.",
+ "h1":"IT for small CPA and bookkeeping firms",
+ "lede":"You hold Social Security numbers, bank details and years of returns, and your deadlines do not move. We look after the computers, network, Microsoft 365 and backups your firm works on.",
+ "problems":[
+  {"h":"A new client email that is not from a client","p":"Tax firms get messages posing as new clients, tax agencies or software vendors, with a link or attachment to open. One stolen password can expose a mailbox full of returns. We filter spam and phishing, require a second step at Microsoft 365 sign-in and run managed endpoint protection on your computers."},
+  {"h":"Client documents arrive as email attachments","p":"W-2s and bank statements land in personal inboxes, get saved to desktops and stay there. Nobody can say where every copy is. We set up Microsoft 365 folders with access by person, review sharing settings and help your staff use the portal you already pay for."},
+  {"h":"The tax program will not open in March","p":"An update reaches one workstation and not another, or the PC holding the shared data runs out of disk space. Work stops for everyone at the worst time. We monitor that hardware, schedule Windows updates around your deadlines and work with the software vendor's support when the problem is theirs."},
+  {"h":"The backup has never been tested","p":"A drive plugged into the file PC can fail or be encrypted along with everything else. Many firms only learn this when they need last year's data. We back up the file-share PC and Microsoft 365 to the cloud every day and run periodic test restores."}
+ ],
+ "tools":[
+  {"name":"Drake Tax","note":"The 2026 requirements list Windows 11 and Windows Server 2019, 2022 and 2025, and do not support ARM processors. It can run from a server or a shared PC, and that machine needs the backup."},
+  {"name":"UltraTax CS","note":"Thomson Reuters does not recommend wireless networks for it, so workstations should be wired. Its server needs a full Windows Server installation, version 2016 or later."},
+  {"name":"Lacerte","note":"Intuit does not support keeping its data in OneDrive, Dropbox or Google Drive sync folders, or on a NAS drive. It belongs on a proper Windows file share with its own backup."},
+  {"name":"QuickBooks Desktop","note":"Services and security updates for the 2023 version ended after May 31, 2026. Firms may keep several versions for different clients, so we track what is installed and what is out of support."},
+  {"name":"Microsoft 365","note":"Email and working papers need sign-in with a second step, careful sharing settings and a backup of their own."},
+  {"name":"Document scanners","note":"Scans should go to a restricted client folder, not a shared desktop. Drivers need checking after major Windows updates."}
+ ],
+ "rule":{
+  "h":"The FTC Safeguards Rule applies to small tax firms",
+  "p":"A firm in the business of preparing income tax returns is a financial institution under this rule, whatever its size, and needs a written information security program. The IRS calls it a WISP. Firms holding information on fewer than 5,000 consumers are excused from four parts: the written risk assessment, the continuous monitoring or penetration testing requirement, the written incident response plan and the annual written report. The rest still applies, including a named person in charge, multi-factor authentication, encryption, staff training and vendor oversight. A bookkeeping firm that prepares no returns should ask its attorney whether it is covered. We help you meet the technical parts and supply the details for your plan. We do not certify compliance.",
+  "source_name":"16 CFR Part 314, Standards for Safeguarding Customer Information (eCFR)",
+  "source_url":"https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314"
+ },
+ "week":[
+  {"h":"Week one: list what holds client data","p":"Michael goes through your computers, accounts, tax software, shared folders and scanners with you. You get a written inventory that you can use in your security plan."},
+  {"h":"Week two: lock down sign-ins and email","p":"We turn on a second sign-in step for every Microsoft 365 user, remove old accounts, set up phishing filtering and correct your email DNS records. Each person gets help with the change at their desk."},
+  {"h":"Weeks three and four: computers, backup, network","p":"We put every PC under monitoring, patching and managed endpoint protection, and start daily cloud backup of the file-share PC and Microsoft 365. We run a test restore, separate guest WiFi from the office network and agree on which dates are off limits for changes."}
+ ],
+ "faq":[
+  {"q":"Will you write our WISP for us?","a":"The plan is yours, and someone at your firm has to own it. IRS Publication 5708 includes a template for small practices. We help fill in the technical sections and set up the controls they describe."},
+  {"q":"Do you know our tax software?","a":"We install it, update it, keep the computers and network it needs in order, and call the vendor's support with you. Questions about preparing a return belong with the vendor or your own staff."},
+  {"q":"What happens if client data is stolen?","a":"Tell us, and we work on containing it by blocking accounts, isolating computers and restoring from backup. The IRS asks tax professionals to report data theft to their local stakeholder liaison. The FTC must be notified within 30 days if unencrypted information on 500 or more consumers was taken, and state law may add duties, so call your attorney and insurer early."}
+ ],
+ "figure_alt":"Illustration of an accountant's desk with a file-share PC, a phone showing a sign-in code, a monitor displaying a tax form and a document scanner feeding a page."
+}

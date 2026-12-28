@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" fill="none">
+<defs>
+<clipPath id="accounting-c-pc"><rect x="36" y="222" width="54" height="150" rx="4"/></clipPath>
+<clipPath id="accounting-c-scan"><path d="M484 304Q484 296 492 296H604Q612 296 612 304L620 366Q620 372 614 372H482Q476 372 476 366Z"/></clipPath>
+</defs>
+<!-- desk -->
+<rect x="42" y="386" width="556" height="78" fill="var(--blue)"/><rect x="42" y="386" width="556" height="12" fill="var(--ink)" opacity=".35"/><path d="M560 386H598V464H560Z" fill="var(--ink)" opacity=".25"/>
+<path d="M228 398V464M412 398V464" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M54 408H216M240 408H400M424 408H548" stroke="var(--blue-pale)" stroke-width="1.5"/>
+<path d="M112 432H158M297 432H343M463 432H509" stroke="var(--grey-pale)" stroke-width="7" stroke-linecap="round"/>
+<rect x="16" y="372" width="608" height="15" rx="2" fill="var(--blue-pale)"/><path d="M16 381H624V387H16Z" fill="var(--blue)" opacity=".3"/><path d="M18 373H622" stroke="var(--paper)" stroke-width="2"/>
+<!-- PC -->
+<rect x="36" y="222" width="54" height="150" rx="4" fill="var(--grey)"/>
+<g clip-path="url(#accounting-c-pc)"><path d="M74 222H90V372H36V364H74Z" fill="var(--ink)" opacity=".35"/><path d="M37.500 222V372M36 223.500H90" stroke="var(--grey-pale)" stroke-width="3"/></g>
+<rect x="44" y="234" width="25" height="7" fill="var(--ink)"/><rect x="44" y="246" width="25" height="7" fill="var(--ink)"/><circle cx="50" cy="268" r="4" fill="var(--paper)"/><path d="M46 308H68M46 317H68M46 326H68M46 335H68M46 344H68" stroke="var(--ink)" stroke-width="1.5"/>
+<!-- phone -->
+<path d="M122 372L132 350H140L158 372Z" fill="var(--grey)"/>
+<rect x="118" y="287" width="40" height="81" rx="6" fill="var(--ink)"/><rect x="122" y="293" width="32" height="68" rx="2" fill="var(--paper)"/><path d="M154 293V361H136Z" fill="var(--grey-pale)"/>
+<path d="M131 316V311A7 7 0 0 1 145 311V316" stroke="var(--red)" stroke-width="3"/><rect x="128" y="315" width="20" height="15" rx="2" fill="var(--red)"/>
+<path d="M127 344H150" stroke="var(--ink)" stroke-width="5" stroke-dasharray="5 4"/>
+<!-- monitor -->
+<path d="M302 312H338V364H302Z" fill="var(--grey)"/><path d="M302 312H338V324H302ZM326 324H338V364H326Z" fill="var(--ink)" opacity=".35"/><path d="M268 372Q268 362 280 362H360Q372 362 372 372Z" fill="var(--grey)"/><path d="M276 364H362" stroke="var(--grey-pale)" stroke-width="2"/>
+<rect x="184" y="154" width="272" height="160" rx="6" fill="var(--ink)"/><path d="M188 156H452" stroke="var(--grey)" stroke-width="2"/>
+<rect x="192" y="162" width="256" height="142" fill="var(--blue-pale)"/><path d="M448 162V304H350Z" fill="var(--blue)" opacity=".2"/>
+<rect x="192" y="162" width="256" height="14" fill="var(--blue)"/>
+<rect x="204" y="186" width="60" height="106" fill="var(--paper)"/><path d="M211 198H256M211 210H248M211 222H256M211 234H244M211 246H256M211 258H250" stroke="var(--grey)" stroke-width="3"/>
+<rect x="276" y="186" width="158" height="118" fill="var(--paper)"/><path d="M286 199H346" stroke="var(--ink)" stroke-width="6"/>
+<path d="M286 213H424M286 230H424M286 247H424M286 264H424M286 281H424M376 213V281" stroke="var(--ink)" stroke-width="1.5"/>
+<path d="M292 222H350M292 239H338M292 256H356M292 273H330" stroke="var(--grey)" stroke-width="3"/><path d="M390 222H418M398 239H418M386 256H418" stroke="var(--blue)" stroke-width="4"/><path d="M386 273H418" stroke="var(--red)" stroke-width="5"/>
+<!-- scanner -->
+<path d="M500 300L508 226H592L600 300Z" fill="var(--grey)"/>
+<path d="M514 210H584V300H514Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/><path d="M524 224H562M524 235H574M524 246H574M524 257H554M524 268H574" stroke="var(--grey)" stroke-width="3"/>
+<path d="M484 304Q484 296 492 296H604Q612 296 612 304L620 366Q620 372 614 372H482Q476 372 476 366Z" fill="var(--grey-pale)"/>
+<g clip-path="url(#accounting-c-scan)"><path d="M590 296H624V372H476V360H596Z" fill="var(--grey)"/><path d="M486 298H610" stroke="var(--paper)" stroke-width="3"/></g>
+<path d="M484 304Q484 296 492 296H604Q612 296 612 304L620 366Q620 372 614 372H482Q476 372 476 366Z" stroke="var(--ink)" stroke-width="1.5"/>
+<rect x="498" y="338" width="84" height="9" fill="var(--ink)"/><circle cx="574" cy="318" r="6" fill="var(--blue)"/><path d="M500 318H540" stroke="var(--ink)" stroke-width="1.5"/>
+<!-- callouts -->
+<g stroke="var(--ink)" stroke-width="1.5"><path d="M56 134V228"/><path d="M138 208V297"/><path d="M320 108V168"/><path d="M549 176V216"/></g>
+<g fill="var(--ink)"><circle cx="56" cy="228" r="3"/><circle cx="138" cy="298" r="3"/><circle cx="320" cy="169" r="3" stroke="var(--paper)"/><circle cx="549" cy="216" r="3"/></g>
+<g fill="var(--ink)" font-family="inherit" font-size="18"><text x="24" y="105">File-share PC,<tspan x="24" dy="21">backed up daily</tspan></text><text x="172" y="200" text-anchor="end">Sign-in code</text><text x="320" y="98" text-anchor="middle">Tax software</text><text x="549" y="168" text-anchor="middle">Document scanner</text></g>
+</svg>

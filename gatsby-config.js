@@ -2,10 +2,10 @@ const config = require('./src/config');
 
 module.exports = {
   siteMetadata: {
-    title: 'Michael Tong',
+    title: 'Tong Digital Solutions',
     description:
-      'Michael Tong is a software engineer who specializes in building (and occasionally designing) exceptional digital experiences.',
-    siteUrl: 'https://michaeltong.me', // No trailing slash allowed!
+      'Managed IT for small offices in Dallas-Fort Worth: computers, email, security and backups for one flat monthly price.',
+    siteUrl: 'https://www.tongdigitalsolutions.com', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '@Michael_Tong1',
   },
@@ -20,8 +20,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: 'MichaelTong',
-        short_name: 'MichaelTong',
+        name: 'Tong Digital Solutions',
+        short_name: 'Tong Digital',
         start_url: '/',
         background_color: config.colors.darkNavy,
         theme_color: config.colors.navy,
@@ -147,12 +147,6 @@ module.exports = {
             },
           },
         ],
-      },
-    },
-    {
-      resolve: `gatsby-plugin-google-analytics`,
-      options: {
-        trackingId: 'UA-45666519-2',
       },
     },
   ],

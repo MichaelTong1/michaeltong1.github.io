@@ -1,0 +1,87 @@
+{
+  "slug": "construction",
+  "nav": "Construction",
+  "title": "IT for Builders and Contractors in Dallas-Fort Worth",
+  "meta": "Managed IT for small DFW builders and trade contractors: office and job trailer networks, email security, file backup and helpdesk.",
+  "h1": "IT for the office, the trailer and the site",
+  "lede": "Your drawings, bids and payments move between an office, a job trailer and whatever is in the superintendent's hand. We look after the network, Microsoft 365, computers and backups that connect them.",
+  "problems": [
+    {
+      "h": "A supplier's bank details change by email",
+      "p": "Someone reads a real billing thread, then sends new payment instructions from a compromised mailbox or a lookalike address. The next draw or supplier payment goes to the wrong account. We secure your Microsoft 365 sign-ins, filter phishing and set up SPF, DKIM and DMARC for your domain, and we help you write a simple rule: call a known number before changing any bank details."
+    },
+    {
+      "h": "The trailer internet is an afterthought",
+      "p": "A consumer router in the trailer often ends up shared by your staff, subs and visitors, with one password that never changes. When it drops, nobody can pull a drawing or send a daily report. We set up and manage a UniFi firewall and WiFi for the trailer, keep guests on a separate network and deal with the internet provider when the line is down."
+    },
+    {
+      "h": "The crew is working from an old drawing",
+      "p": "A revised sheet sits in someone's inbox, or a tablet has not synced since it left the office. The mistake turns up after the work is in place. We set up shared project folders in Microsoft 365 with the right access for each person, and work with your project software's support when files stop syncing."
+    },
+    {
+      "h": "People leave and their access stays",
+      "p": "Project managers, estimators and office staff change, and old logins to email and job files are easy to forget. A former employee can still open bids, or a mailbox nobody watches gets taken over. We follow a set checklist when someone starts or leaves, including blocking sign-in and handing their mail and files to the person you choose."
+    }
+  ],
+  "tools": [
+    {
+      "name": "Procore",
+      "note": "Drawings must be downloaded to a phone or tablet before they open offline, and they need a connection to pick up new versions. Procore recommends at least 64 GB of free storage on mobile devices."
+    },
+    {
+      "name": "Bluebeam Revu",
+      "note": "Bluebeam's end-of-life date for Revu 20 is December 31, 2026. Revu 21 is licensed to named users, who need to go online about every 30 days to stay signed in."
+    },
+    {
+      "name": "QuickBooks Desktop",
+      "note": "Services and security updates for the 2023 version ended after May 31, 2026, so check which version you run. The company file needs a stable wired connection and a backup that has been test restored."
+    },
+    {
+      "name": "Microsoft 365",
+      "note": "Email, bids, contracts and job folders often live here. Sign-in security, sharing settings and a separate backup matter more than which plan you buy."
+    },
+    {
+      "name": "Tablets and phones",
+      "note": "They hold company email and drawings, and they get lost. Each needs a screen lock, current updates and its own user account, so access can be cut off without disturbing everyone else."
+    },
+    {
+      "name": "Job trailer network",
+      "note": "It needs an internet line that suits the site, a managed firewall and WiFi that reaches the work area. Office traffic and guest traffic should be kept apart."
+    }
+  ],
+  "rule": {
+    "h": "Texas law covers your employee records",
+    "p": "Payroll and hiring files hold Social Security and driver's license numbers. Texas law requires a business to use reasonable procedures to protect that information. After a breach, affected people must be told without unreasonable delay and within 60 days of the business determining it happened. If 250 or more Texans are affected, the attorney general must be notified within 30 days. We help you meet the technical side with access controls, patching, endpoint protection and backups. Your attorney should advise on the legal side.",
+    "source_name": "Texas Business and Commerce Code, Sections 521.052 and 521.053",
+    "source_url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.521.htm"
+  },
+  "week": [
+    {
+      "h": "Week one: see what you have",
+      "p": "Michael visits the office and an active trailer and lists the computers, network equipment, accounts and software versions. You get a plain list of what needs attention first."
+    },
+    {
+      "h": "Week two: secure email and accounts",
+      "p": "We tighten Microsoft 365 sign-in, turn on phishing filtering, check your email DNS records and remove accounts that should be gone. We also agree on the call-back rule for payment changes with whoever pays the bills."
+    },
+    {
+      "h": "Weeks three and four: network and backup",
+      "p": "We put computers under monitoring, patching and managed endpoint protection, and start daily backups of Microsoft 365 and the PC that holds your shared files. Then we bring the office and trailer networks under management and run a test restore."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you set up internet at a new job site?",
+      "a": "We can help you choose a service, deal with the provider, and install and manage the firewall and WiFi. The connection itself comes from the carrier, so availability and install dates depend on the address."
+    },
+    {
+      "q": "Do you support our estimating, CAD or project management software?",
+      "a": "We install it, keep it updated and work with the vendor's support when it breaks. We are not trainers or experts in how to estimate or draw with it."
+    },
+    {
+      "q": "What should we do if a payment has already gone to the wrong account?",
+      "a": "Call your bank immediately and ask it to contact the receiving bank, then report it to the FBI at ic3.gov. After that, call us so we can secure the affected mailbox and look at how it was accessed. We cannot recover the money."
+    }
+  ],
+  "figure_alt": "Illustration of a job trailer with its side cut away to show a laptop, firewall and switch, an outdoor WiFi access point on the roof, and a tablet showing a floor plan beside a hard hat."
+}

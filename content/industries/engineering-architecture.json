@@ -1,0 +1,87 @@
+{
+  "slug": "engineering-architecture",
+  "nav": "Engineers & architects",
+  "title": "IT for Engineers and Architects in Dallas-Fort Worth",
+  "meta": "Managed IT for small engineering and architecture offices in DFW: project file backup, CAD and BIM workstations, licenses, email security and network.",
+  "h1": "IT for small engineering and architecture offices",
+  "lede": "Your drawings, models and calculations are the business, and a deadline does not move because a workstation failed. We look after the computers, network, accounts and backups behind them.",
+  "problems": [
+    {
+      "h": "References break when folders move",
+      "p": "A sheet set can depend on dozens of linked drawings, images and data shortcuts. Someone renames a project folder or maps a drive differently, and sheets open with pieces missing. We keep drive mappings and folder access the same on every PC, and restore from backup when a folder is lost."
+    },
+    {
+      "h": "A shared model on the wrong kind of storage",
+      "p": "Revit's file-based worksharing expects an office network, and Autodesk says ordinary cloud sync folders do not give the same result. Putting a central model in one can leave people with conflicting copies. We check where your live models sit, keep the office network and file PC healthy, and work with Autodesk support if you move to its cloud service."
+    },
+    {
+      "h": "One PC on a different version",
+      "p": "A new workstation gets this year's release while the rest of the office is on an older one, or a consultant sends a newer file. Once a Revit model is upgraded, it cannot be saved back to the older release. We record which version each project PC runs and schedule CAD and BIM updates around your projects."
+    },
+    {
+      "h": "Payment and bid emails that are not what they seem",
+      "p": "Your office trades invoices, drawings and file links with owners, contractors and consultants, many of whom you have never met. That makes a fake file-share link or a changed bank detail easy to miss. We filter spam and phishing, secure Microsoft 365 sign-ins and set up SPF, DKIM and DMARC to make your own domain harder to imitate."
+    }
+  ],
+  "tools": [
+    {
+      "name": "AutoCAD and Civil 3D",
+      "note": "References and data shortcuts need to stay in the same storage environment as the drawings that use them. Mixing local and Autodesk cloud copies causes trouble."
+    },
+    {
+      "name": "Revit",
+      "note": "Everyone on a shared model needs the same release. File-based central models belong on the office network, not in a general cloud sync folder."
+    },
+    {
+      "name": "Autodesk accounts",
+      "note": "Licenses follow a named person's sign-in. When someone leaves, the license and access to cloud projects both need to be reassigned."
+    },
+    {
+      "name": "Bluebeam Revu",
+      "note": "Bluebeam's end-of-life date for Revu 20 is December 31, 2026, including its access to Studio Sessions and Projects. Check which version each PC runs."
+    },
+    {
+      "name": "SketchUp",
+      "note": "The subscription is tied to a Trimble ID. Use a work email for it, so the account stays with the firm when a person leaves."
+    },
+    {
+      "name": "Large-format plotter",
+      "note": "It sits on the network for years, often with old firmware and drivers. A fixed address and a tested driver on each PC prevent many deadline-day printing problems."
+    }
+  ],
+  "rule": {
+    "h": "Architects must keep sealed documents for ten years",
+    "p": "Texas rules require an architect to keep the sealed, signed and dated original of each construction document, or a copy with the seal, signature and date clearly legible, for at least ten years from the date of signature. That is longer than most office PCs last. Daily backup and periodic test restores help you meet that duty, but you still need to decide what is filed, where, and for how long. Engineers have a separate Board rule on keeping electronic seals and signatures secure.",
+    "source_name": "22 Texas Administrative Code § 1.103(c), Texas Board of Architectural Examiners",
+    "source_url": "https://www.tbae.texas.gov/wp-content/uploads/2023/09/Arch-Rules-August-2023-eff.-9-6-23.pdf"
+  },
+  "week": [
+    {
+      "h": "Week 1: map the projects",
+      "p": "Michael lists your workstations, software releases, licenses, shared drives and the plotter, and asks which deadlines are close. The first cloud backup of the file-share PC and Microsoft 365 starts."
+    },
+    {
+      "h": "Weeks 2 and 3: protect and tidy",
+      "p": "We add monitoring, patching and managed antivirus, tighten Microsoft 365 sign-ins and email filtering, and put the firewall, switch and WiFi under management. Restarts and CAD updates are planned around your submittals."
+    },
+    {
+      "h": "Week 4: test a real project",
+      "p": "We restore a sample project from backup and ask one of your team to open it with its references. You get a written list of equipment, versions, licenses and accounts, and a short list of what to replace or decide next."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will updates break our CAD or BIM software?",
+      "a": "Windows security updates and yearly CAD releases are separate decisions. We keep security patches current and leave CAD and BIM upgrades until you agree the timing, because a new release can affect every open project. If an update does cause trouble, we work on it with the vendor's support."
+    },
+    {
+      "q": "Can people work on project files from home?",
+      "a": "Often, but the right method depends on the file. Documents and PDFs work well in Microsoft 365, while linked drawings and shared models can be slow or unsafe over a sync folder or a remote connection. We look at how your team works and which cloud service your software vendor supports before recommending one."
+    },
+    {
+      "q": "Can you help with Revit standards or drawing templates?",
+      "a": "No. We install and update the software, keep the workstations and network running, and deal with the vendor over faults and licenses. Templates, families and drawing standards are better handled by your own CAD or BIM lead, or a specialist."
+    }
+  ],
+  "figure_alt": "A large-format plotter printing a floor plan stands beside a desk with two monitors showing a building elevation and a site plan, all wired to a wall-mounted firewall and switch and a PC holding the project files."
+}

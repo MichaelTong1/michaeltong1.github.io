@@ -1,0 +1,87 @@
+{
+ "slug": "land-surveying",
+ "nav": "Land surveying",
+ "title": "IT Support for Land Surveyors in Dallas-Fort Worth",
+ "meta": "Managed IT for DFW land surveying firms: job file backup, field-to-office sync, CAD workstation updates, email security and office WiFi.",
+ "h1": "IT for survey crews and the office that drafts the plat",
+ "lede": "Your work starts in a data collector and ends as a sealed plat, and every step in between is a file. We look after the computers, network, accounts and backups those files depend on.",
+ "problems": [
+  {
+   "h": "Every job lives on one office PC",
+   "p": "In many small firms the server is a desktop in the corner with a shared folder on it. When its drive fails or someone drags a folder to the wrong place, current jobs and old ones go together. We monitor that PC's health, back it up to the cloud every day and run periodic test restores so you know the copy opens."
+  },
+  {
+   "h": "Field data gets stuck between the truck and the office",
+   "p": "A crew finishes a boundary, but the job file is still on the collector, on a USB stick or in someone's personal email. The drafter waits, or starts from the wrong version. We set up the accounts, WiFi and office PCs that your field software's own sync depends on, and work with the vendor's support when it stops."
+  },
+  {
+   "h": "Scans and drone flights fill the drive",
+   "p": "One drone flight or laser scan can take more space than years of ordinary drawings. The shared drive fills, saving slows down and the backup may no longer finish overnight. We watch free space and backup results, and agree with you which raw data stays on the working drive and which moves elsewhere."
+  },
+  {
+   "h": "A replaced PC takes the CAD license with it",
+   "p": "Survey and CAD programs are tied to a named sign-in, an activation or a license server, depending on what you bought. If nobody recorded which, a dead workstation can leave a drafter idle while you look for old emails. We keep a list of what is installed where, install and update the software, and deal with the vendor over license problems."
+  }
+ ],
+ "tools": [
+  {
+   "name": "Trimble Access and Trimble Sync Manager",
+   "note": "Sync Manager passes jobs between the office and controllers through the cloud. It needs working sign-ins, a current version at both ends and a reliable connection."
+  },
+  {
+   "name": "Trimble Business Center",
+   "note": "Processes field data, point clouds and imagery on an office workstation. Projects can become large, so where they are saved decides whether they get backed up."
+  },
+  {
+   "name": "Carlson Survey and SurvPC",
+   "note": "Carlson Survey runs on IntelliCAD or AutoCAD, so the two versions have to match before either is updated. Know whether your license is standalone or served over the network."
+  },
+  {
+   "name": "Leica Captivate and Leica Infinity",
+   "note": "Captivate runs on the field controller and Infinity in the office. Check how each job gets across, and that the office copy sits in a folder that is backed up."
+  },
+  {
+   "name": "AutoCAD and Civil 3D",
+   "note": "Each user signs in with an Autodesk account and can work offline for up to 30 days. Drawings that reference other files break when folders are moved or renamed."
+  },
+  {
+   "name": "PIX4Dmatic",
+   "note": "Its maker recommends 250 to 400 GB of free SSD space to process 2,000 to 5,000 images, before counting the photos themselves or the results."
+  }
+ ],
+ "rule": {
+  "h": "Your electronic seal has to be kept secure",
+  "p": "Texas Board rules require registered surveyors to take reasonable steps to secure their physical and electronic seals and electronic signatures, and to have reasonable security measures protecting the electronic files. If one is lost, the surveyor must notify the Board in writing as soon as possible, and no later than 30 days after discovering it. A seal image in an open shared folder is hard to square with that. We can restrict who can open the folder, protect the PC and secure the email account that sends sealed work, which helps you meet the rule. How you apply it remains your professional decision.",
+  "source_name": "22 Texas Administrative Code § 138.33(d), Sealing Procedures",
+  "source_url": "https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-138-33"
+ },
+ "week": [
+  {
+   "h": "Week 1: find where the jobs are",
+   "p": "Michael lists your PCs, collectors, software versions, licenses and shared folders, and asks a crew and a drafter to walk through one real job. The first cloud backup of the file-share PC starts. With years of records, that first upload can take a while."
+  },
+  {
+   "h": "Weeks 2 and 3: secure the office",
+   "p": "We put monitoring, patching and managed antivirus on the computers, tighten Microsoft 365 sign-ins and spam filtering, and sort out the firewall and WiFi. CAD workstation updates are agreed with you first, so nothing changes on the day a plat is due."
+  },
+  {
+   "h": "Week 4: prove it works",
+   "p": "We restore a sample job folder from backup and ask your drafter to open the drawing and its references. You get a written list of equipment, licenses and accounts, plus anything that still needs a decision from you."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can you back up decades of old jobs as well as current ones?",
+   "a": "Yes, if they are on the file-share PC or in Microsoft 365. We first look at how much there is, because old scans and drone photos affect the size and the length of the first backup. Jobs on loose USB drives need to be copied into the shared folder before they are covered."
+  },
+  {
+   "q": "Do you support our total stations, rovers and survey software?",
+   "a": "We install and update the office software, keep the PCs and network it uses working, and deal with the vendor's support for you. We do not repair or calibrate instruments, and we do not teach CAD or survey methods. Your equipment dealer remains the right call for those."
+  },
+  {
+   "q": "Can we just move all our drawings to OneDrive?",
+   "a": "It suits documents and finished PDFs, but be careful with live CAD projects. Drawings that reference other files depend on folder paths, and two people can end up with conflicting copies. We would look at how your drawings are linked before moving anything."
+  }
+ ],
+ "figure_alt": "A total station on a tripod and a GNSS rover pole with a data collector stand beside an office desk, where a monitor shows a plat and the PC holding shared job files is backed up to the cloud."
+}

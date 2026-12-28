@@ -4,13 +4,28 @@
  * See: https://www.gatsbyjs.org/docs/node-apis/
  */
 
+const fs = require('fs');
 const path = require('path');
 const _ = require('lodash');
+const { industries } = require('./src/config');
 
 exports.createPages = async ({ actions, graphql, reporter }) => {
   const { createPage } = actions;
   const postTemplate = path.resolve(`src/templates/post.js`);
   const tagTemplate = path.resolve('src/templates/tag.js');
+
+  // Industry pages, in the order set in src/config.js
+  const industryDir = path.resolve('content/industries');
+  industries.forEach(({ slug }) => {
+    createPage({
+      path: `/industries/${slug}/`,
+      component: path.resolve('src/templates/industry.js'),
+      context: {
+        industry: JSON.parse(fs.readFileSync(path.join(industryDir, `${slug}.json`), 'utf8')),
+        svg: fs.readFileSync(path.join(industryDir, `${slug}.svg`), 'utf8'),
+      },
+    });
+  });
 
   const result = await graphql(`
     {
