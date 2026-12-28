@@ -14,7 +14,7 @@ const AboutPage = ({ location }) => (
   <Layout
     location={location}
     title="About Michael Tong"
-    description="Michael Tong owns Tong Digital Solutions and looks after IT for small offices in Dallas-Fort Worth. Background, experience and resume.">
+    description="Michael Tong owns Tong Digital Solutions and looks after IT for small offices in the Dallas Metroplex. Background, experience and resume.">
     <StyledAbout>
       <section>
         <h1>You deal with Michael directly</h1>

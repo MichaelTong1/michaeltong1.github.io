@@ -7,7 +7,6 @@ import { navLinks } from '@config';
 import { loaderDelay } from '@utils';
 import { useScrollDirection, usePrefersReducedMotion } from '@hooks';
 import { Menu } from '@components';
-import { IconLogo } from '@components/icons';
 
 const StyledHeader = styled.header`
   ${({ theme }) => theme.mixins.flexBetween};
@@ -66,29 +65,11 @@ const StyledNav = styled.nav`
     ${({ theme }) => theme.mixins.flexCenter};
 
     a {
-      display: flex;
-      align-items: center;
-      gap: 14px;
       color: var(--green);
       font-family: var(--font-sans);
       font-size: var(--fz-xl);
       font-weight: 600;
       white-space: nowrap;
-
-      &:hover,
-      &:focus {
-        svg {
-          fill: var(--green-tint);
-        }
-      }
-
-      svg {
-        width: 38px;
-        height: 38px;
-        fill: none;
-        transition: var(--transition);
-        user-select: none;
-      }
     }
   }
 `;
@@ -161,12 +142,10 @@ const Nav = ({ isHome }) => {
     <div className="logo" tabIndex="-1">
       {isHome ? (
         <a href="/" aria-label="Tong Digital Solutions home">
-          <IconLogo />
           <span>Tong Digital Solutions</span>
         </a>
       ) : (
         <Link to="/" aria-label="Tong Digital Solutions home">
-          <IconLogo />
           <span>Tong Digital Solutions</span>
         </Link>
       )}

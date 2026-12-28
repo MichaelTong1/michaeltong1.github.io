@@ -5,8 +5,8 @@ import { BusinessContact, IndustryList, Layout, Page } from '@components';
 const IndustriesPage = ({ location }) => (
   <Layout
     location={location}
-    title="Industries We Support in Dallas-Fort Worth"
-    description="Managed IT for Dallas-Fort Worth surveyors, title and insurance offices, accountants, engineers, architects, builders and law firms.">
+    title="Industries We Support in the Dallas Metroplex"
+    description="Managed IT for Dallas Metroplex surveyors, title and insurance offices, accountants, engineers, architects, builders and law firms.">
     <Page>
       <section>
         <h1>IT that fits how your office works</h1>

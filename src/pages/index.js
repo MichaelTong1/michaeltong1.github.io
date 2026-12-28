@@ -67,7 +67,7 @@ const IndexPage = ({ location }) => (
             <h1>Your office IT, handled</h1>
             <p className="lede">
               Tong Digital Solutions looks after the computers, email, security and backups of small
-              offices in Dallas-Fort Worth, for one flat monthly price.
+              offices in the Dallas Metroplex, for one flat monthly price.
             </p>
             <Actions>
               <a className="primary" href="#contact">

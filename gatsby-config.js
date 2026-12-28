@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Tong Digital Solutions',
     description:
-      'Managed IT for small offices in Dallas-Fort Worth: computers, email, security and backups for one flat monthly price.',
+      'Managed IT for small offices in the Dallas Metroplex: computers, email, security and backups for one flat monthly price.',
     siteUrl: 'https://www.tongdigitalsolutions.com', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '@Michael_Tong1',

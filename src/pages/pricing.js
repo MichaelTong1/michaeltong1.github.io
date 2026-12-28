@@ -248,7 +248,7 @@ const PricingPage = ({ location }) => (
   <Layout
     location={location}
     title="Managed IT Pricing"
-    description="Managed IT for Dallas-Fort Worth offices at $125 per person per month, or $50 per computer for teams of 1 to 3, plus sales tax. Estimate your price.">
+    description="Managed IT for Dallas Metroplex offices at $125 per person per month, or $50 per computer for teams of 1 to 3, plus sales tax. Estimate your price.">
     <Page>
       <section>
         <h1>One flat price a month, worked out in advance</h1>

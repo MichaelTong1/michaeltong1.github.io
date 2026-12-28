@@ -106,8 +106,8 @@ const services = [
 const ServicesPage = ({ location }) => (
   <Layout
     location={location}
-    title="Managed IT Services in Dallas-Fort Worth"
-    description="Help desk, computers, Microsoft 365, security, backups and UniFi networks for small Dallas-Fort Worth offices, managed for a flat monthly price.">
+    title="Managed IT Services in the Dallas Metroplex"
+    description="Help desk, computers, Microsoft 365, security, backups and UniFi networks for small Dallas Metroplex offices, managed for a flat monthly price.">
     <Page>
       <section>
         <h1>Everything a small office needs from an IT department</h1>
