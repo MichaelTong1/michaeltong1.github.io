@@ -46,7 +46,7 @@ const services = [
     text: 'Call or email when something is not working, Monday to Friday, 8 a.m. to 5 p.m. We answer the same business day.',
     items: [
       'New hires set up, departing staff removed',
-      'One office visit a month within 30 miles on the Managed plan',
+      'One office visit a month on the Managed plan, up to 2 hours and within 30 miles',
       'Calls to your internet, printer and software vendors made for you',
     ],
   },
@@ -81,7 +81,7 @@ const services = [
     name: 'Backups',
     text: 'Your files and email are backed up every day, and every three months we test that we can get them back.',
     items: [
-      'An online copy that survives fire, theft and ransomware',
+      'An online copy that survives fire, theft and ransomware, with 1 TB per office included on the Managed plan',
       'An optional backup drive in your office for a second copy',
     ],
   },

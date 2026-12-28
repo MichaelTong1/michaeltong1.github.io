@@ -106,16 +106,22 @@ const IndexPage = ({ location }) => (
             <p className="amount">
               $125 <small>per person per month</small>
             </p>
-            <p>For offices of 4 or more. Unlimited help desk and one office visit a month.</p>
+            <p>
+              For offices of 4 or more. Unlimited help desk and one office visit a month, up to 2
+              hours.
+            </p>
           </div>
           <div>
             <h3>Light plan</h3>
             <p className="amount">
               $50 <small>per computer per month</small>
             </p>
-            <p>For home offices and teams of 1 to 3. Help is $125 an hour when you need it.</p>
+            <p>
+              Only for teams of 1 to 3, such as home offices. Help is $125 an hour when you need it.
+            </p>
           </div>
         </StyledPlans>
+        <p className="note">Prices are plus any sales tax that applies.</p>
         <Actions>
           <Link to="/pricing/">Work out your monthly price</Link>
         </Actions>

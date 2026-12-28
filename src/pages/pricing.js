@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import PropTypes from 'prop-types';
 import styled from 'styled-components';
 import { BusinessContact, Grid, Layout, Page, Table } from '@components';
-import { estimateLight, estimateManaged } from '@utils/estimate';
+import { estimateLight, estimateManaged, lightAllowed, rates } from '@utils/estimate';
 
 const StyledEstimate = styled.div`
   display: grid;
@@ -21,7 +21,7 @@ const StyledEstimate = styled.div`
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    margin: 0 0 20px;
+    margin: 20px 0;
     padding: 0;
     border: 0;
   }
@@ -41,6 +41,11 @@ const StyledEstimate = styled.div`
     border-radius: var(--border-radius);
     color: var(--lightest-slate);
     cursor: pointer;
+  }
+
+  .plan:has(:disabled) {
+    color: var(--slate);
+    cursor: not-allowed;
   }
 
   .plan input {
@@ -87,12 +92,18 @@ const StyledEstimate = styled.div`
   }
 `;
 
+const team = [
+  ['people', 'People who use a computer'],
+  ['emailOnly', 'People with email only'],
+];
+
 const fields = {
   managed: [
-    ['people', 'People who use a computer'],
-    ['emailOnly', 'People with email only'],
+    ['extraComputers', 'Extra computers, beyond two per person'],
     ['shared', 'Shared computers'],
-    ['servers', 'Servers or backup drives'],
+    ['windowsServers', 'Windows servers'],
+    ['backupDrives', 'Backup drives'],
+    ['storageTb', 'Online backup storage, in TB'],
   ],
   light: [['computers', 'Computers']],
 };
@@ -100,25 +111,46 @@ const fields = {
 const usd = n => `$${n.toLocaleString('en-US')}`;
 
 const Estimate = () => {
-  const [plan, setPlan] = useState('managed');
+  const [choice, setChoice] = useState('managed');
   const [counts, setCounts] = useState({
     people: 5,
     emailOnly: 0,
+    extraComputers: 0,
     shared: 0,
-    servers: 1,
+    windowsServers: 0,
+    backupDrives: 1,
+    storageTb: 1,
     computers: 2,
   });
+  const canUseLight = lightAllowed(counts);
+  const plan = canUseLight ? choice : 'managed';
   const managed = plan === 'managed';
   const result = managed ? estimateManaged(counts) : estimateLight(counts);
+
+  const renderCount = ([key, label]) => (
+    <label className="count" key={key} htmlFor={`count-${key}`}>
+      {label}
+      <input
+        type="number"
+        inputMode="numeric"
+        min="0"
+        max="200"
+        id={`count-${key}`}
+        value={counts[key]}
+        onChange={e => setCounts({ ...counts, [key]: e.target.value })}
+      />
+    </label>
+  );
 
   return (
     <StyledEstimate>
       <div>
+        {team.map(renderCount)}
         <fieldset>
           <legend>Plan</legend>
           {[
-            ['managed', 'Managed, 4 or more people'],
-            ['light', 'Light, 1 to 3 people'],
+            ['managed', 'Managed'],
+            ['light', 'Light, teams of 1 to 3 only'],
           ].map(([value, label]) => (
             <label className="plan" key={value} htmlFor={`plan-${value}`}>
               <input
@@ -127,30 +159,18 @@ const Estimate = () => {
                 id={`plan-${value}`}
                 value={value}
                 checked={plan === value}
-                onChange={() => setPlan(value)}
+                disabled={value === 'light' && !canUseLight}
+                onChange={() => setChoice(value)}
               />
               {label}
             </label>
           ))}
         </fieldset>
-        {fields[plan].map(([key, label]) => (
-          <label className="count" key={key} htmlFor={`count-${key}`}>
-            {label}
-            <input
-              type="number"
-              inputMode="numeric"
-              min="0"
-              max="200"
-              id={`count-${key}`}
-              value={counts[key]}
-              onChange={e => setCounts({ ...counts, [key]: e.target.value })}
-            />
-          </label>
-        ))}
+        {fields[plan].map(renderCount)}
       </div>
       <output aria-live="polite">
         <p className="total">{usd(result.monthly)}</p>
-        <p>per month, plus {usd(result.setup)} once for setup.</p>
+        <p>per month, plus {usd(result.setup)} once for setup, and any sales tax that applies.</p>
         {result.atMinimum && <p>This is the $500 monthly minimum for the Managed plan.</p>}
         {!managed && <p>Help is $125 an hour when you need it.</p>}
       </output>
@@ -159,27 +179,35 @@ const Estimate = () => {
 };
 
 const plans = [
-  ['Best for', 'Offices of 4 or more people', 'Home offices and teams of 1 to 3'],
+  ['Who it is for', 'Best for offices of 4 or more people', 'Only for teams of 1 to 3'],
   ['Price', '$125 per person per month', '$50 per computer per month'],
   ['Help desk', 'Included, unlimited', '$125 per hour'],
   ['Updates and virus protection', 'Included', 'Included'],
   ['Backups checked every day', 'Included', 'Included'],
+  [
+    'Online backup storage',
+    '1 TB per office, then $20 per TB a month',
+    'Billed by the storage company',
+  ],
   ['Email accounts set up and managed', 'Included', '$125 per hour'],
-  ['Visit to your office, within 30 miles', 'One per month included', '$125 per hour'],
+  ['Visit to your office, within 30 miles', 'One a month, up to 2 hours', '$125 per hour'],
   ['One-time setup fee', 'Same as one month of service', '$100 per computer'],
   ['Monthly minimum', '$500', 'None'],
 ];
 
 const managedPrices = [
-  ['Person who uses a computer, all their computers included', '$125'],
-  ['Person who only has email, such as field staff', '$30'],
-  ['Shared computer, such as a front desk or plotter PC', '$40'],
-  ['Server or backup drive', '$75'],
+  ['Person who uses a computer, with up to two computers', `$${rates.person}`],
+  ['Each extra computer for that person', `$${rates.extraComputer}`],
+  ['Person who only has email, such as field staff', `$${rates.emailOnly}`],
+  ['Shared computer, such as a front desk or plotter PC', `$${rates.shared}`],
+  ['Windows server', `$${rates.windowsServer}`],
+  ['Backup drive (NAS)', `$${rates.backupDrive}`],
+  ['Online backup beyond 1 TB per office, per TB', `$${rates.extraTb}`],
 ];
 
 const extras = [
   ['Big jobs, such as a new server or an office move', 'Fixed price, quoted first'],
-  ['Extra office visits, or beyond 30 miles', '$125 per hour'],
+  ['Office visits beyond one a month, 2 hours or 30 miles', '$125 per hour'],
   ['Nights, weekends and holidays', '$185 per hour'],
   ['New equipment and software licenses', 'Quoted before you buy'],
   ['Cabling, phones and cameras', 'Quoted first'],
@@ -220,7 +248,7 @@ const PricingPage = ({ location }) => (
   <Layout
     location={location}
     title="Managed IT Pricing"
-    description="Managed IT for Dallas-Fort Worth offices at $125 per person per month, or $50 per computer for teams of 1 to 3. See what is included and estimate your price.">
+    description="Managed IT for Dallas-Fort Worth offices at $125 per person per month, or $50 per computer for teams of 1 to 3, plus sales tax. Estimate your price.">
     <Page>
       <section>
         <h1>One flat price a month, worked out in advance</h1>
@@ -268,6 +296,7 @@ const PricingPage = ({ location }) => (
         </Grid>
         <p className="note">
           Hourly work is billed in 15-minute blocks, and you get a price before any of it starts.
+          All prices on this page are plus any sales tax that applies.
         </p>
       </section>
       <section>
@@ -281,8 +310,8 @@ const PricingPage = ({ location }) => (
             </p>
             <p>
               Keep an online copy as well. A single drive on its own protects you from a broken
-              computer, but fire, theft or ransomware can take both copies. The storage company
-              bills the online copy by how much you store.
+              computer, but fire, theft or ransomware can take both copies. The Managed plan
+              includes 1 TB of online backup for the office, then it is $20 per TB a month.
             </p>
           </div>
           <div>
@@ -303,10 +332,10 @@ const PricingPage = ({ location }) => (
             <p>Cancel any time with 30 days’ notice.</p>
           </div>
           <div>
-            <h3>Your bill follows your staff count</h3>
+            <h3>Your bill changes only when you do</h3>
             <p>
-              It goes up or down only when your team does. Prices are reviewed once a year with 60
-              days’ notice.
+              It goes up or down only when your people, equipment or storage change. Prices are
+              reviewed once a year with 60 days’ notice.
             </p>
           </div>
           <div>
