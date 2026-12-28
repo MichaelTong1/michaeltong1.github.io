@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://michaeltong.me/sitemap-index.xml
-Host: https://michaeltong.me
+Sitemap: https://www.tongdigitalsolutions.com/sitemap-index.xml
+Host: https://www.tongdigitalsolutions.com
